@@ -1,0 +1,2 @@
+import type {Diagnostic} from '../api';
+export default function RecommendationsPanel({recommendations}:{recommendations:Diagnostic['recommendations']}){return <section className="panel"><h2>Recommendations</h2>{recommendations.length?recommendations.map(r=><article className="issue" key={r.rule}><strong>{r.rule}</strong><p>{r.recommendation}</p></article>):<p className="muted">No rule-based recommendations in the latest diagnostic run.</p>}</section>}

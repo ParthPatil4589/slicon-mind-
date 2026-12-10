@@ -1,0 +1,40 @@
+# Python
+# Byte-compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+
+# IDEs
+.vscode/
+.idea/
+
+# Environment variables
+.env
+.env.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Data
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm
+*.bak
+*.joblib
+*.pkl
+.pytest_cache/
+node_modules/
+dist/
+*.tsbuildinfo
+.claude/
+legacy-data/
